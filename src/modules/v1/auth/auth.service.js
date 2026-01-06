@@ -1,7 +1,7 @@
 const bcrypt = require('bcrypt');
 const jwt = require('jsonwebtoken');
 const model = require('./auth.model');
-const { JWT_SECRET } = require('../../config/jwt');
+const { JWT_SECRET } = require('../../../config/jwt');
 
 exports.register = async (data = {}) => {
     const { email, password } = data;

@@ -1,6 +1,6 @@
 const express = require('express');
 const morgan = require('morgan');
-const routes = require('./routes');
+const v1Routes = require('./routes/v1');
 const logger = require('./middlewares/logger.middleware');
 const swaggerSetup = require('./config/swagger');
 const rateLimit = require('express-rate-limit');
@@ -21,7 +21,7 @@ app.use(globalLimiter);
 
 app.use(logger);
 app.use(morgan('dev'));
-app.use('/api', routes);
+app.use('/api/v1', v1Routes);
 swaggerSetup(app);
 app.use(errorLogger);
 app.use(errorMiddleware);

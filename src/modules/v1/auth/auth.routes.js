@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const controller = require('./auth.controller');
-const authMiddleware = require('../../middlewares/auth.middleware');
+const authMiddleware = require('../../../middlewares/auth.middleware');
 const rateLimit = require('express-rate-limit');
 
 const loginLimiter = rateLimit({
