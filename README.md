@@ -59,11 +59,13 @@ express/
 │   ├── app.js
 │   ├── server.js
 │   ├── routes/
-│   │   └── auth.routes.js
+│   │   └── v1/
+│   │       └── auth.routes.js
 │   ├── modules/
-│   │   └── auth/
-│   │       ├── auth.controller.js
-│   │       └── auth.service.js
+│   │   └── v1/
+│   │       └── auth/
+│   │           ├── auth.controller.js
+│   │           └── auth.service.js
 │   ├── middlewares/
 │   │   ├── logger.middleware.js
 │   │   ├── error.middleware.js
