@@ -84,7 +84,7 @@ express/
 ### Register
 
 ```
-POST /api/auth/register
+POST /api/v1/auth/register
 Content-Type: application/json
 Body:
 {
@@ -107,7 +107,7 @@ Réponse :
 ### Login
 
 ```
-POST /api/auth/login
+POST /api/v1/auth/login
 Content-Type: application/json
 Body:
 {
@@ -131,7 +131,7 @@ Réponse :
 ### Profile (JWT)
 
 ```
-GET /api/auth/profile
+GET /api/v1/auth/profile
 Headers:
 Authorization: Bearer <JWT_TOKEN>
 ```

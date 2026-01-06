@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const authController = require('./src/modules/auth/auth.controller');
+const authController = require('./src/modules/v1/auth/auth.controller');
 
 
 router.post('/auth/register', authController.register);

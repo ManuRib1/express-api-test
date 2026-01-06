@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const filePath = path.join(__dirname, '../../../users.json');
+const filePath = path.join(__dirname, '../../../../users.json');
 
 const read = () =>
     JSON.parse(fs.readFileSync(filePath, 'utf8'));

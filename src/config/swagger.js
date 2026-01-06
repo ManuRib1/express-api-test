@@ -20,10 +20,10 @@ const options = {
         },
         security: [{ bearerAuth: [] }],
         servers: [
-            { url: 'http://localhost:3000/api' }
+            { url: 'http://localhost:3000/api/v1' }
         ]
     },
-    apis: ['./src/modules/**/*.js'],
+    apis: ['./src/modules/v1/**/*.js'],
 };
 
 const specs = swaggerJsdoc(options);
