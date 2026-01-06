@@ -35,5 +35,10 @@
     "id": 5,
     "email": "test@test.com",
     "password": "$2b$10$9KG4B791XZ9JfC5Dk3TYEOCx09LPbsm0TctRJ5/4KZJGIGSBG2EkO"
+  },
+  {
+    "id": 6,
+    "email": "test1@test.com",
+    "password": "$2b$10$4OPCt9/.sb8QN6aSjD8tme7aP.JB111c0YGZiOQe6XaTf.rK1NjPS"
   }
 ]
