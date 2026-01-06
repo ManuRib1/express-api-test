@@ -208,10 +208,3 @@ npm run dev
 * Tester les endpoints avec Postman ou Swagger UI
 
 ```
-
----
-
-Si tu veux, je peux te faire **une version enrichie avec diagramme d’architecture + exemple de Swagger prêt à coller**, pour que le README soit vraiment **pro et partageable avec ton équipe**.  
-
-Veux‑tu que je fasse ça ?
-```
