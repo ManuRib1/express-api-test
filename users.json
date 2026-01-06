@@ -30,5 +30,10 @@
     "age": 41,
     "role": "moderator",
     "createdAt": "2024-03-20T18:45:00Z"
+  },
+  {
+    "id": 5,
+    "email": "test@test.com",
+    "password": "$2b$10$9KG4B791XZ9JfC5Dk3TYEOCx09LPbsm0TctRJ5/4KZJGIGSBG2EkO"
   }
 ]

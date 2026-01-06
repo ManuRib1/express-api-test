@@ -1,8 +1,13 @@
 const express = require('express');
 const router = express.Router();
-const controller = require('./controller');
+const authController = require('./src/modules/auth/auth.controller');
 
-router.get('/users', controller.getUsers);
-router.post('/users', controller.createUser);
+
+router.post('/auth/register', authController.register);
+router.post('/auth/login', authController.login);
+
+router.get('/profile', authMiddleware, (req, res) => {
+    res.json({ message: 'Accès autorisé', user: req.user });
+});
 
 module.exports = router;
