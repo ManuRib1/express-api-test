@@ -22,6 +22,7 @@ app.use(globalLimiter);
 app.use(logger);
 app.use(morgan('dev'));
 app.use('/api/v1', v1Routes);
+app.use('/uploads', express.static('uploads'));
 swaggerSetup(app);
 app.use(errorLogger);
 app.use(errorMiddleware);

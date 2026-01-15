@@ -4,3 +4,5 @@
 .idea
 /logs/*
 !/logs/.gitkeep
+/uploads/*
+
