@@ -5,7 +5,7 @@ const { JWT_SECRET } = require('../../../config/jwt');
 
 exports.register = async (data = {}) => {
     const { email, password } = data;
-    if (model.findByEmail(email))
+    if (await model.findByEmail(email))
         throw new Error('User exists');
 
     const hash = await bcrypt.hash(password, 10);
@@ -13,7 +13,7 @@ exports.register = async (data = {}) => {
 };
 
 exports.login = async ({ email, password }) => {
-    const user = model.findByEmail(email);
+    const user = await model.findByEmail(email);
     if (!user) throw new Error('Invalid credentials');
 
     const match = await bcrypt.compare(password, user.password);
